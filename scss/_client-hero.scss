@@ -1,0 +1,31 @@
+.client-hero {
+  padding-top: 96px;
+  padding-bottom: 64px;
+  text-align: center;
+
+  h1 {
+    max-width: 500px;
+    margin: 0 auto 32px auto;
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 48px;
+    font-style: medium;
+    color: #000000;
+  }
+
+  p {
+    max-width: 800px;
+    margin: 0 auto 64px auto;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 0.7);
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .client-hero {
+    padding: 0 24px;
+  }
+}

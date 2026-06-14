@@ -1,0 +1,46 @@
+.community-wrapper {
+  background-color: #ffffff;
+
+  .community {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    .community-image {
+      height: 396px;
+      width: 528px;
+      border-radius: 14px;
+      background-image: url(../images/about.png);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    .community-content {
+      width: 528px;
+      min-height: 324px;
+
+      .community-content-title {
+        font-size: 36px;
+        font-weight: 500;
+        font-style: medium;
+      }
+
+      .community-content-desc {
+        font-size: 18px;
+        font-weight: 400;
+        color: rgba(10, 10, 10, 0.7);
+      }
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  .community-wrapper {
+    padding: 0 24px;
+  }
+}

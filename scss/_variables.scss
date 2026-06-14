@@ -1,0 +1,27 @@
+// Site sizes
+$site-max-width: 1104px;
+$big-media-query: 1000px;
+$medium-media-query: 882px;
+$small-media-query: 720px;
+
+// Font colors
+$primary-font-color: rgba(10, 10, 10, 0.7);
+$primary-header-color: #0a0a0a;
+
+// Button colors
+$primary-black: #030213;
+$secondary-gray: #eceef2;
+$primary-button-font-color: #ffffff;
+$secondary-button-font-color: #030213;
+$border-color: rgba(0, 0, 0, 0.1);
+
+// Background colors
+$choose-wrapper: rgba(236, 236, 240);
+$card-shadow-color: rgba(0, 0, 0, 0.15);
+$card-shadow-color-hover: rgba(0, 0, 0, 0.4);
+$footer-background-color: rgba(236, 236, 240, 0.5);
+
+// Button Color Variables
+
+$primary-button-background-color: $primary-black;
+$secondary-button-background-color: $secondary-gray;

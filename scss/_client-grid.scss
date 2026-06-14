@@ -1,0 +1,31 @@
+.client-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+
+  .client-card {
+    background-color: #000000;
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+    margin-bottom: 100px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+    overflow: hidden;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  .client-grid {
+    padding: 0 24px;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+  }
+}

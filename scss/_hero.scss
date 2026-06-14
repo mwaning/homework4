@@ -1,0 +1,98 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-top: 80px;
+  padding-bottom: 80px;
+
+  .hero-content {
+    width: 528px;
+    min-height: 278px;
+
+    .hero-header {
+      font-size: 48px;
+      font-weight: 500;
+      line-height: 48px;
+      font-style: medium;
+    }
+
+    .hero-subheader {
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 28px;
+      color: rgba(0, 0, 0, 0.7);
+      margin-top: 24px;
+    }
+
+    .hero-buttons {
+      margin-top: 24px;
+
+      a {
+        text-decoration: none;
+        font-size: 16px;
+      }
+
+      .hero-black-button {
+        background-color: #030213;
+        color: #ffffff !important;
+        padding: 12px 24px;
+        border-radius: 10px;
+        margin-right: 16px;
+        transition: 0.3s ease;
+        display: inline-block;
+
+        &:hover {
+          transform: translateY(-5px);
+        }
+      }
+
+      .hero-gray-button {
+        background-color: #eceef2;
+        color: #030213 !important;
+        padding: 12px 24px;
+        border-radius: 10px;
+        border-color: rgba(0, 0, 0, 0.1);
+        border-style: solid;
+        transition: 0.3s ease;
+        display: inline-block;
+
+        &:hover {
+          transform: translateY(-5px);
+        }
+      }
+    }
+  }
+
+  .hero-image {
+    width: 528px;
+    min-height: 352px;
+    background-image: url(../images/team.png);
+    border-radius: 14px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
+
+@media (max-width: 1000px) {
+  .hero {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    gap: 24px;
+    text-align: center;
+
+    .hero-content {
+      .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 24px;
+      }
+    }
+  }
+}

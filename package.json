@@ -1,0 +1,25 @@
+{
+  "name": "homework4",
+  "version": "1.0.0",
+  "description": "Using your existing TechFlow project:",
+  "main": "index.js",
+  "scripts": {
+    "serve": "live-server",
+    "compile:sass": "sass scss/styles.scss css/styles.css -w --no-source-map"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mwaning/homework4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mwaning/homework4/issues"
+  },
+  "homepage": "https://github.com/mwaning/homework4#readme",
+  "devDependencies": {
+    "sass": "^1.101.0"
+  }
+}
